@@ -97,16 +97,15 @@ A decade of joy we’ll never replace."
 
 The user does not see the underlying XML, but fills in this information in a property panel:
 
-<img width="770" height="621" alt="image" src="https://github.com/user-attachments/assets/bca97118-06da-43b7-b957-14efebdb066f" />
+<img width="771" height="584" alt="image" src="https://github.com/user-attachments/assets/b608a981-4c43-4938-9ab8-65c148ea22d5" />
 
-After the book is create, there are multiple methods of exporting the book:
+After the book is created, there are multiple methods of exporting the book:
 
 * Printing to a printer or PDF print driver.
 * Exporting page images and letting scanner software create a PDF.
 * Having Photo Printer export a PDF file directly.
 
 The books follow Kindle rules with mirrored margins and are limited to letter size pages (8 1/2 x 11 inches).
-
 
 <img width="2975" height="3850" alt="page_011" src="https://github.com/user-attachments/assets/25505204-2e6b-4baa-a8e6-43f4f391da3a" />
 
