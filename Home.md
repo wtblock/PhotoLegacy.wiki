@@ -66,6 +66,7 @@ Album folders contain the information at the top of the properties panel and are
 	<Keywords value="" type="string" />
 </Album>
 ```
+
 Depending which toolbar buttons are checked (orange in the screen shot represent checked items), album information can easily be copied into the selected image's metadata.
 
 # Example PhotoPrinter Document
@@ -92,6 +93,7 @@ This example shows the structure of a `.PP` PhotoPrinter document and the fields
 	<ExportDPI value="400" type="string" />
 </PhotoPrinter>
 ```
+
 The user does not see the underlying XML but fills in this information in a property panel illustrated on the left side of the screen shot above. 
 
 > The three folder definitions: Start, End, Export Folders, use relative notation by beginning with a `dot backslash`. If the entire working folder (Photographs in these examples) are copied to another computer, cloud drive, or SSD, everything will continue to work in the new location.
