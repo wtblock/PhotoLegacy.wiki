@@ -1,5 +1,8 @@
 # PhotoLegacy Suite
 
+## A Note of Caution  
+> In the medical field, professionals adhere to the Hippocratic Oath, which includes the principle, "First do no harm." Applying this philosophy to the preservation of our family's photographic legacy, I recommend never working directly on the original images. Instead, copy your photographs to a designated working folder, as I will explain below. Should an error occur, only the copy will be affected, leaving the original intact. It is a common misconception that working on a cloud drive constitutes a backup; however, the cloud functions more like a mirror. If an incorrect file is accidentally copied over one of your images, the cloud will synchronize and replicate this change. Therefore, it is advisable to always perform your work on a local drive.
+
 The **PhotoLegacy** solution is a multi-application system for organizing, indexing, exploring, and printing a large family photo archive.
 
 It consists of:
