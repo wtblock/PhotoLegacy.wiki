@@ -10,6 +10,8 @@ It consists of:
 - **PhotoPrinter** – Tool for generating high-resolution photo albums based on folder ranges, metadata, and optional queries.
 - **Common Library** – Shared code for index I/O, metadata structures, and utility classes.
 
+This is a Visual Studio 2019 solution.
+
 ## Folder Structure
 
 The following is an example of a working folder:
