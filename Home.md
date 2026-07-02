@@ -302,9 +302,6 @@ The PhotoPrinter is designed to compile all your efforts in labeling and arrangi
 
 Immediately after opening a document or creating a new document, the `Built` toolbar button is enabled. Pressing that button will render the pages of the book for the user to preview. The Table of Contents section of the Properties panel will navigate to the first page of the album when the user clicks on the album entry.
 
-**NOTE FIRST RELEASE BUG**
-> The PDF and Export buttons are grayed out in the first release because they require all of the folders to be present. The ZIP file of the first release does not have a `Books` folder for the PDF or Export buttons to place their output in. To enable these buttons, the user needs to correct this first release by creating a Books folder inside of the Legacy folder.
-
 After building the book and verifying the output is what is expected, the user can export the book as a PDF or as a collection of page images in a folder under the Books folder with the same name as the title of the book. To generate a PDF, click on the PDF toolbar button. To generate image files for every page, press on the Export toolbar button. There is one other option for outputting the book and that is to print it. The printer can be a physical printer or a printer driver such as the `Microsoft Print to PDF` driver. This was the original intent, but the **Microsoft driver fails on very large books**. There are other PDF print drivers associated with other software that the user may find to be useful. 
 
 When exporting image files, this is the equivalent of scanning a book and getting images of each page. Most scanners have the ability to take those pages and assemble them as PDF files and again the user may find this approach useful.
