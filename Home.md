@@ -17,7 +17,7 @@ It consists of:
 
 ## Introductory YouTube Video
 
-[2026.07.02 Photo Legacy Introduction](https://youtu.be/Qw0raSPlLkw)
+> [2026.07.02 Photo Legacy Introduction](https://youtu.be/Qw0raSPlLkw)
 
 ## Folder Structure
 
