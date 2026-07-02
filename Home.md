@@ -15,6 +15,10 @@ It consists of:
 
 > **PhotoLegacy is a Visual Studio 2019 solution.**
 
+## Introductory YouTube Video
+
+[2026.07.02 Photo Legacy Introduction](https://youtu.be/Qw0raSPlLkw)
+
 ## Folder Structure
 
 The following is an example of a working folder:
