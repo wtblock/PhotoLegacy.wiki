@@ -19,6 +19,10 @@ It consists of:
 
 > [2026.07.02 Photo Legacy Introduction](https://youtu.be/Qw0raSPlLkw)
 
+## Accessing Photo Legacy
+
+
+
 ## Folder Structure
 
 The following is an example of a working folder:
