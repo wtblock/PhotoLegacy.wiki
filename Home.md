@@ -21,7 +21,7 @@ It consists of:
 
 ## Accessing Photo Legacy
 
-
+> [2026.07.01 Accessing Photo Legacy](https://youtu.be/xLYYrXlAo2o)
 
 ## Folder Structure
 
