@@ -25,6 +25,10 @@ It consists of:
 
 ## Folder Structure
 
+First a YouTube video describing how to setup a demonstration workspace:
+
+> [2026.07.01 Organizing Photo Legacy Workspace](https://youtu.be/LAhNvPPC2bA)
+
 The following is an example of a working folder:
 
 - **Legacy** (working folder)
