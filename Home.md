@@ -310,6 +310,10 @@ Album folders contain the information at the top of the properties panel and are
 
 Depending which toolbar buttons are checked (orange in the screen shot represent checked items), album information can easily be copied into the selected image's metadata.
 
+Here is a YouTube video demonstrating how to use PhotoExplorer:
+
+> [2026.07.03 Photo Explorer Introduction](https://youtu.be/erDjL7Wy0Fc)
+
 # Example PhotoPrinter Document
 
 The PhotoPrinter is designed to compile all your efforts in labeling and arranging photographs into books suitable for publication on Kindle. These books are formatted with letter-sized pages and margins that comply with Kindle's guidelines. Once the book's content is specified by completing the properties, a cover page is generated, a table of contents is created, pages are rendered, and the property panel displays a list of pages, enabling the user to easily navigate the entire document. The final step is to export the book as a PDF file, which can then be uploaded to Kindle.
