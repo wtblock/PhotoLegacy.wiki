@@ -351,5 +351,9 @@ The user does not see the underlying XML but fills in this information in a prop
 
 > The three folder definitions: Start, End, Export Folders, use relative notation by beginning with a `dot backslash`. If the entire working folder (Photographs in these examples) are copied to another computer, cloud drive, or SSD, everything will continue to work in the new location.
 
+The following YouTube video provides an introduction to using PhotoPrinter:
+
+> [2026.07.04 Using the Photo Printer Application](https://youtu.be/fYKZy7GZZqA)
+
 # Conclusion
-This is just an introduction to the Photo Legacy applications and detailed documentation will follow shortly.
+This is just an introduction to the Photo Legacy applications and the linked YouTube videos will give more details on how to use the programs.
